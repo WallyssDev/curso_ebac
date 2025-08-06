@@ -1,4 +1,4 @@
-#Exercicios bootstrap#
-
-- Um formulário com bootstrap.
-- Usando mask para verificaçãod e inputs.
+#Exercício - Bootstrap
+#Dicas
+- Criando formulário com bootstrap.
+- Usando mask para verificação em campos de input.
